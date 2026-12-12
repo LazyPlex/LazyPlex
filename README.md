@@ -1,5 +1,8 @@
 # Genesis Native: open-source research reference
 
+> **Genesis Native now has a dedicated public home:** [LazyPlex/genesis-native](https://github.com/LazyPlex/genesis-native). This earlier public reference branch remains online because it was used in the original OpenAI Codex Open Source Fund application. Please review the new repository for the canonical source, current tests, and future changes.
+
+
 **Status:** experimental research code. **Not** a pretrained model, a production-ready assistant, or evidence of GPT-class performance.
 
 Genesis Native is an independent, from-scratch PyTorch implementation of a small causal language model, with a reversible UTF-8 byte tokenizer, optional deterministic byte-pair tokenizer, training and evaluation scripts, checkpoint/resume support, a rights-conscious corpus preparation tool, and controlled instruction-learning experiments.
